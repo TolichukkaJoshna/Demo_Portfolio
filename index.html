@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML + CSS + JS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <!---Header Section-->
+   <header>
+    <div class="header-content">
+       <h1 class="fade-in">Tolichukka Joshna</h1>
+      <p class="fade-in subtitle">Front-End Web Developer</p>
+      <div class="header-decoration "> </div>
+    </div>
+    </header>
+    <!--Navigation Section-->
+    <nav>
+      <ul>
+          <li><a href="#About">About</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </nav>
+    <br>
+    <!--About Me Section-->
+    <section id="About" class="fade-in" >
+    <div class="section-header">
+      <h2>About Me</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-image-container">
+        <div class="profile-image-container">
+        <img src="images/panda.jpg" class="profile-image"/>
+      </div>
+    </div>
+      <div class="about-text-content ">
+                <p class="about-text">
+                    I am a passionate developer with a strong interest in building innovative and user-friendly software solutions. I enjoy turning ideas into functional applications through coding, creativity, and continuous learning.
+                </p>
+                <div class="skills">
+                    <div class="skill-item">HTML</div>
+                    <div class="skill-item">CSS</div>
+                    <div class="skill-item">Java Script</div>
+                    <div class="skill-item">Web Development</div>
+                </div>
+         </div>
+    </section>
+    <section id="projects" class="fade-in">
+      <div class="section-header">
+        <h2>My Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="images/check-list.png" style="width: 70px; height: 70px;" class="to-do-image">
+          <h3>To Do List</h3>
+          <p>A simple to-do list application that helps you to do your work efficiently.</p>
+          <div class="project-tech">
+            <div class="tech-tag">Html</div>
+            <div class="tech-tag">Css</div>
+            <div class="tech-tag">javascript</div>
+          </div>
+        </div>
+        <div>
+          <div class="project-card">
+            <img src="images/weather-app.png" style="width: 70px; height: 70px;" class="to-do-image">
+            <h3>Weather App</h3>
+            <p>A simple Weather application that provides real time weather updates to you at any location.</p>
+            <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+        </div>
+      </div>
+    </section>
+    <section id="Contact" class="fade-in">
+      <div class="section-header">
+        <h2>Contact Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-content">
+        <p class="contact-intro" >If you have any questions or would like to 
+                collaborate, feel reach out to me via email 
+                or connect with us on social media.</p><br>
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Enter your name" required/>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Enter your mail" required/>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Enter a message(optional)" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Tolichukka Joshna. All Rights Reserved.</p>
+     </footer>
+  </body>
+</html>
